@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08110f">
+  <title>드라코니아 — 용의 세계</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2309110f'/%3E%3Cpath d='M32 10C20 18 16 28 16 40c0 8 6 12 16 16 10-4 16-8 16-16 0-12-4-22-16-30Zm0 10c5 5 7 10 7 16 0 5-3 9-7 12-4-3-7-7-7-12 0-6 2-11 7-16Z' fill='none' stroke='%23c7a96a' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="brand" href="#top" aria-label="드라코니아 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 6c-7 5-11 12-11 20 0 7 4 12 11 16 7-4 11-9 11-16 0-8-4-15-11-20Zm0 8c3 3 5 7 5 12 0 4-2 8-5 10-3-2-5-6-5-10 0-5 2-9 5-12Z"/><path d="M20 20c-5-1-9 1-12 5 4 0 7 2 9 5M28 20c5-1 9 1 12 5-4 0-7 2-9 5"/></svg>
+        </span>
+        <span>DRACONIA</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+      <div class="menu" id="menu">
+        <a href="#world">세계관</a>
+        <a href="#clans">종족</a>
+        <a href="#chronicle">연대기</a>
+        <a href="#join" class="nav-cta">입장 신청</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="mountains mountains-back"></div>
+        <div class="mountains mountains-front"></div>
+        <div class="dragon-silhouette">
+          <svg viewBox="0 0 760 430" role="img" aria-label="용의 실루엣">
+            <path d="M397 241c-65-10-118-55-163-94-23-20-53-38-89-50 24 31 42 56 54 81-24-7-48-18-72-33 17 35 42 58 73 74-30 3-58 13-82 30 57 2 102 14 138 38 32 21 53 48 64 81l23-5c-4-32 1-61 16-87 18-31 43-55 79-70-8-32-21-58-40-80-20-23-47-45-82-67 2 43 10 83 25 119-2-48 9-91 34-128 27-40 64-70 113-89-13 42-18 82-15 119 18-22 43-38 75-48-12 30-18 61-17 93 33-8 66-7 99 3-26 22-48 48-66 78l-47 20c-29 11-53 27-72 48Z"/>
+            <path d="M344 336c-30 16-63 27-98 32 32-27 58-53 78-78M449 326c31 13 57 31 78 54-41-9-74-23-99-43"/>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">THE AGE OF EMBERS · 1000 A.D.</p>
+        <h1>잊혀진 불꽃이<br><em>다시 깨어난다</em></h1>
+        <p class="hero-copy">고대의 맹약이 무너진 시대,<br>여섯 용족의 운명이 한 인물에게 엮인다.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#world">세계 탐험하기 <span>↗</span></a>
+          <button class="button button-ghost" type="button" id="trailerButton"><span class="play">▶</span> 예고편 보기</button>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span> SCROLL</div>
+    </section>
+
+    <section class="world" id="world">
+      <div class="section-heading reveal">
+        <p class="kicker">01 / WORLD</p>
+        <h2>불과 피와 바람이 만든 대륙</h2>
+        <p>드라코니아는 용의 숨결로 태어나고,<br>왕의 이름으로 기억되는 땅이다.</p>
+      </div>
+      <div class="realm-grid">
+        <article class="realm-card realm-large reveal">
+          <div class="realm-art ember-art">
+            <div class="sun"></div>
+            <div class="castle"></div>
+            <div class="grain"></div>
+          </div>
+          <div class="realm-info">
+            <span>01</span>
+            <div><p>THE EMPIRE</p><h3>잿불 제국</h3></div>
+            <p>화산의 심장 위에 세워진 불의 도시</p>
+          </div>
+        </article>
+        <article class="realm-card reveal">
+          <div class="realm-art frost-art">
+            <div class="moon-small"></div>
+            <div class="ice-spire"></div>
+            <div class="grain"></div>
+          </div>
+          <div class="realm-info">
+            <span>02</span>
+            <div><p>THE NORTH</p><h3>얼음의 성소</h3></div>
+          </div>
+        </article>
+        <article class="realm-card reveal">
+          <div class="realm-art forest-art">
+            <div class="forest-moon"></div>
+            <div class="ancient-tree"></div>
+            <div class="grain"></div>
+          </div>
+          <div class="realm-info">
+            <span>03</span>
+            <div><p>THE WILD</p><h3>태고의 숲</h3></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="clans" id="clans">
+      <div class="clan-copy reveal">
+        <p class="kicker">02 / CLANS</p>
+        <h2>네 피 속에 흐르는<br><em>용의 맹세</em></h2>
+        <p>각 혈통은 다른 의지와 서로 다른 힘을 가졌다. 당신은 어느 바람을 타고 태어났는가?</p>
+        <a href="#join" class="text-link">모든 종족 살펴보기 <span>→</span></a>
+      </div>
+      <div class="clan-visual reveal" aria-label="용족 종족 선택">
+        <div class="sigil-ring">
+          <button class="sigil active" type="button" data-clan="화염" data-name="피르 크라키아" data-copy="분노와 의지를 불로 벼리는 전사의 혈통" style="--i:0">火</button>
+          <button class="sigil" type="button" data-clan="얼음" data-name="닌벨 스카르" data-copy="영원한 겨울 속에 진실을 숨기는 냉기의 혈통" style="--i:1">冰</button>
+          <button class="sigil" type="button" data-clan="숲" data-name="이르단 베르" data-copy="생명의 뿌리와 교신하며 세상을 기억하는 숲의 혈통" style="--i:2">森</button>
+          <button class="sigil" type="button" data-clan="바람" data-name="아에리온" data-copy="하늘의 경계를 넘어 자유와 폭풍을 다루는 혈통" style="--i:3">風</button>
+        </div>
+        <div class="clan-detail">
+          <p id="clanType">FIRE CLAN</p>
+          <h3 id="clanName">피르 크라키아</h3>
+          <p id="clanCopy">분노와 의지를 불로 벼리는 전사의 혈통</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chronicle" id="chronicle">
+      <div class="section-heading reveal">
+        <p class="kicker">03 / CHRONICLE</p>
+        <h2>역사는 불길 속에 기록된다</h2>
+      </div>
+      <div class="timeline">
+        <article class="event reveal">
+          <time>YEAR 000</time>
+          <span class="event-dot"></span>
+          <div><p>THE FIRST BOND</p><h3>첫 맹약의 서약</h3></div>
+        </article>
+        <article class="event reveal">
+          <time>YEAR 476</time>
+          <span class="event-dot"></span>
+          <div><p>THE GREAT WAR</p><h3>천 년의 전쟁</h3></div>
+        </article>
+        <article class="event reveal">
+          <time>YEAR 998</time>
+          <span class="event-dot"></span>
+          <div><p>THE BLACK RETURN</p><h3>칠흑의 심장 재등장</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="join" id="join">
+      <div class="join-inner reveal">
+        <p class="kicker">ENTER THE AGE OF EMBERS</p>
+        <h2>운명의 날개를 펼칠<br>때가 되었다</h2>
+        <a class="button button-light" href="mailto:realm@draconia.world">길드 가입 신청 <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 6c-7 5-11 12-11 20 0 7 4 12 11 16 7-4 11-9 11-16 0-8-4-15-11-20Zm0 8c3 3 5 7 5 12 0 4-2 8-5 10-3-2-5-6-5-10 0-5 2-9 5-12Z"/><path d="M20 20c-5-1-9 1-12 5 4 0 7 2 9 5M28 20c5-1 9 1 12 5-4 0-7 2-9 5"/></svg>
+      </span>
+      <span>DRACONIA</span>
+    </a>
+    <p>© 1000 DRACONIA. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+  <dialog class="trailer-modal" id="trailerModal">
+    <button class="modal-close" type="button" aria-label="닫기">×</button>
+    <div class="modal-art">
+      <div class="modal-dragon">◆</div>
+      <p>DRACONIA</p>
+      <h2>세계의 문이 열립니다</h2>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
